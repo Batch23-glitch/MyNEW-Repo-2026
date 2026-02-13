@@ -1,2 +1,27 @@
 # MyNEW-Repo-2026
-THIS IS MY FIRAT REPO
+THIS IS MY FIRAT REPO <br>
+<html>
+     <head>
+        <link rel="stylesheet" href="style.css">
+        <title>BLOG</title>
+     </head>
+     <body>
+        <header>
+            <div class="logo">
+                <h1 class="logo-text"><span style="color: brown;">BHARAT</span>NAMA</h1>
+            </div>
+            <i class="fa fa-bars menu-toggle"></i>
+            <ul class="nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact us</a>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+                </li>
+            </ul>
+        </header>
+     </body>
+</html>
